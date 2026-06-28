@@ -4,10 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b127d6e8-35b2-46c2-aaab-6479f2ec2127" name="Changes" comment="Intial commit">
-      <change afterPath="$PROJECT_DIR$/README.MD" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="b127d6e8-35b2-46c2-aaab-6479f2ec2127" name="Changes" comment="add requirements.txt and readme file">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/,gitkeep" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.MD" beforeDir="false" afterPath="$PROJECT_DIR$/README.MD" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,18 +20,20 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="RESET_MODE" value="MIXED" />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;history&quot;: [
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "history": [
     {
-      &quot;state&quot;: &quot;MERGED&quot;,
-      &quot;assignee&quot;: &quot;mohamed1-abdeldayem&quot;
+      "state": "MERGED",
+      "assignee": "mohamed1-abdeldayem"
+    },
+    {
+      "author": "mohamed1-abdeldayem"
     }
   ],
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;MERGED&quot;,
-    &quot;assignee&quot;: &quot;mohamed1-abdeldayem&quot;
+  "lastFilter": {
+    "author": "mohamed1-abdeldayem"
   }
-}</component>
+}]]></component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/mohamed1-abdeldayem/Mini-RAG-App.git&quot;,
@@ -143,7 +147,39 @@
       <option name="project" value="LOCAL" />
       <updated>1782642208799</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="add raad me file">
+      <option name="closed" value="true" />
+      <created>1782650096508</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1782650096508</updated>
+    </task>
+    <task id="LOCAL-00006" summary="add requirements.txt file">
+      <option name="closed" value="true" />
+      <created>1782650177157</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1782650177157</updated>
+    </task>
+    <task id="LOCAL-00007" summary="add requirements.txt and readme file">
+      <option name="closed" value="true" />
+      <created>1782650214524</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1782650214524</updated>
+    </task>
+    <task id="LOCAL-00008" summary="add requirements.txt and readme file">
+      <option name="closed" value="true" />
+      <created>1782650234949</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1782650234949</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -196,6 +232,11 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Intial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Intial commit" />
+    <MESSAGE value="add raad me file" />
+    <MESSAGE value="add requirements.txt file" />
+    <MESSAGE value="add requirements.txt and readme file" />
+    <MESSAGE value="Merge branch 'tut-001' of https://github.com/mohamed1-abdeldayem/Mini-RAG-App into tut-001" />
+    <MESSAGE value="update .gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="update .gitignore" />
   </component>
 </project>
